@@ -1,0 +1,196 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #222;
+}
+
+.topbar {
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+  padding: 10px 0;
+}
+
+.logo-links {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 12px;
+}
+
+.navtabs {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  background: #f9f9f9;
+  border-bottom: 2px solid #ddd;
+}
+
+.navtabs a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  padding: 14px 16px;
+  display: inline-block;
+}
+
+.navtabs a:hover {
+  border-bottom: 4px solid #e3350d;
+}
+
+.main-area {
+  display: flex;
+  gap: 20px;
+  padding: 22px 12px;
+}
+
+.main-news {
+  flex: 3;
+  background: #ffffff;
+  border: 1px solid #d8d8d8;
+}
+
+.main-news img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.news-text {
+  padding: 14px 16px;
+}
+
+.highlight-yellow {
+  background: #ffde00;
+}
+
+.side-cards {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.card {
+  padding: 18px;
+  color: #fff;
+  font-weight: bold;
+}
+
+.tone-red { background: #e3350d; }
+.tone-purple { background: #7b62a3; }
+.tone-blue { background: #2a75bb; }
+
+.extra-row {
+  display: flex;
+  gap: 20px;
+  padding: 0 12px 22px 12px;
+}
+
+.small-card {
+  flex: 1;
+  padding: 20px;
+  color: #fff;
+  font-weight: bold;
+  text-align: left;
+}
+
+.tone-dark { background: #111111; }
+.tone-cobalt { background: #0071c4; }
+.tone-sky { background: #3dc7ef; }
+
+.featured-strip {
+  background: #222222;
+  color: #ffffff;
+  padding: 20px 12px 28px 12px;
+}
+
+.featured-title {
+  display: inline-block;
+  font-size: 20px;
+  padding: 8px 18px;
+  background: #000000;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.pokemon-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 12px;
+}
+
+.pokemon-card {
+  background: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px 10px;
+  flex: 1;
+}
+
+.pokemon-card img {
+  width: 100px;
+  height: 100px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 8px auto;
+}
+
+.latest-section {
+  padding: 30px 12px;
+  background: #ffffff;
+}
+
+.latest-heading {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.latest-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.latest-card {
+  flex: 1;
+  background: #f4f4f4;
+  border: 1px solid #ddd;
+  overflow: hidden;
+}
+
+.latest-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+}
+
+.latest-text {
+  padding: 12px;
+}
+
+.latest-text .tag {
+  font-size: 12px;
+  font-weight: bold;
+  color: #777;
+  display: block;
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+
+.latest-text h4 {
+  font-size: 15px;
+  line-height: 1.4;
+  color: #222;
+}
+
